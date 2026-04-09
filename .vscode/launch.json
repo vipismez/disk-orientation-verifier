@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Disk Orientation Verifier",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--angle",
+        "10",
+        "--samples",
+        "1000000",
+        "--trials",
+        "5",
+        "--seed",
+        "20260409"
+      ]
+    }
+  ]
+}

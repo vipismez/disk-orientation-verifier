@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run disk orientation verifier",
+			"type": "shell",
+			"command": "C:/Users/vipis/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"./main.py"
+			],
+			"isBackground": false
+		}
+	]
+}
